@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T20:52:07.424950+00:00",
+  "generated_at_utc": "2026-11-29T01:58:59.611164+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -18,39 +18,6 @@
   "time_change_notification_window": "one_calendar_month",
   "launches": [
     {
-      "uid": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-      "rocket": "Falcon 9",
-      "mission": "USSF-380",
-      "is_net": false,
-      "date_text": "November 28",
-      "scheduled_date": "2026-11-28",
-      "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-      "location_code": "CA",
-      "time_description": "Saturday, November 28 at 10:26 PM PST",
-      "launch_time_utc": "2026-11-29T06:26:45+00:00",
-      "updated_text": "2026-11-28T18:39:31Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
-      "jellyfish": {
-        "likely": false,
-        "confidence": "unavailable",
-        "phase": null,
-        "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": -67.35,
-        "required_sunlit_altitude_km": 10170.7,
-        "sunset_utc": "2026-11-29T00:51:42.374945+00:00",
-        "sunrise_utc": "2026-11-28T14:48:44.215072+00:00",
-        "minutes_after_sunset": 335.0,
-        "minutes_before_sunrise": null,
-        "window_start_utc": null,
-        "window_end_utc": null,
-        "reason": "The Sun is too far below the horizon for the strongest ascent plume to remain sunlit.",
-        "model": "solar-geometry-v1"
-      },
-      "notified_lead_hours": [
-        24
-      ]
-    },
-    {
       "uid": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
       "rocket": "Falcon 9",
       "mission": "Cygnus CRS-2 NG-25",
@@ -61,7 +28,7 @@
       "location_code": "FL",
       "time_description": "Sunday, November 29 at 10:47 AM EST",
       "launch_time_utc": "2026-11-29T15:47:23+00:00",
-      "updated_text": "2026-11-28T17:57:49Z",
+      "updated_text": "2026-11-29T01:58:27Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -82,6 +49,37 @@
       "notified_lead_hours": [
         24
       ]
+    },
+    {
+      "uid": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
+      "rocket": "Falcon 9",
+      "mission": "USSF-380",
+      "is_net": false,
+      "date_text": "November 29",
+      "scheduled_date": "2026-11-29",
+      "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
+      "location_code": "CA",
+      "time_description": "Sunday, November 29 at 6:26 PM PST",
+      "launch_time_utc": "2026-11-30T02:26:00+00:00",
+      "updated_text": "2026-11-29T01:51:22Z",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
+      "jellyfish": {
+        "likely": false,
+        "confidence": "unavailable",
+        "phase": null,
+        "reference_location": "Vandenberg Space Force Base",
+        "solar_elevation_deg": -19.08,
+        "required_sunlit_altitude_km": 370.3,
+        "sunset_utc": "2026-11-30T00:51:30.644009+00:00",
+        "sunrise_utc": "2026-11-29T14:49:38.578567+00:00",
+        "minutes_after_sunset": 94.5,
+        "minutes_before_sunrise": null,
+        "window_start_utc": null,
+        "window_end_utc": null,
+        "reason": "The Sun is too far below the horizon for the strongest ascent plume to remain sunlit.",
+        "model": "solar-geometry-v1"
+      },
+      "notified_lead_hours": []
     },
     {
       "uid": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
