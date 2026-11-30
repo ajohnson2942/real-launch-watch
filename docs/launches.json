@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T19:10:30.772452+00:00",
+  "generated_at_utc": "2026-11-30T01:54:14.141097+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -28,7 +28,7 @@
       "location_code": "CA",
       "time_description": "Sunday, November 29 at 8:22 PM PST",
       "launch_time_utc": "2026-11-30T04:22:05+00:00",
-      "updated_text": "2026-11-29T17:24:31Z",
+      "updated_text": "2026-11-29T23:41:26Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -47,6 +47,7 @@
         "model": "solar-geometry-v1"
       },
       "notified_lead_hours": [
+        3,
         24
       ]
     },
