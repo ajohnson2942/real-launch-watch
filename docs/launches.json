@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T18:58:49.690913+00:00",
+  "generated_at_utc": "2026-12-05T01:44:16.331083+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -46,30 +46,32 @@
         "reason": "The sky is expected to be too bright for a strong twilight-plume contrast.",
         "model": "solar-geometry-v1"
       },
-      "notified_lead_hours": []
+      "notified_lead_hours": [
+        24
+      ]
     },
     {
       "uid": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "rocket": "Falcon 9",
       "mission": "OneWeb 21",
       "is_net": false,
-      "date_text": "December 6",
-      "scheduled_date": "2026-12-06",
+      "date_text": "December 7",
+      "scheduled_date": "2026-12-07",
       "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
       "location_code": "CA",
-      "time_description": "Sunday, December 6 at 7:54 AM PST",
-      "launch_time_utc": "2026-12-06T15:54:00+00:00",
-      "updated_text": "2026-12-03T21:07:22Z",
+      "time_description": "Monday, December 7 at 7:50 AM PST",
+      "launch_time_utc": "2026-12-07T15:50:00+00:00",
+      "updated_text": "2026-12-04T20:17:36Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
         "confidence": "unavailable",
         "phase": null,
         "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": 9.37,
+        "solar_elevation_deg": 8.56,
         "required_sunlit_altitude_km": 0.0,
-        "sunset_utc": "2026-12-07T00:51:02.822595+00:00",
-        "sunrise_utc": "2026-12-06T14:55:40.470911+00:00",
+        "sunset_utc": "2026-12-08T00:51:06.610746+00:00",
+        "sunrise_utc": "2026-12-07T14:56:28.934016+00:00",
         "minutes_after_sunset": null,
         "minutes_before_sunrise": null,
         "window_start_utc": null,
