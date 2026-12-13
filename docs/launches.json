@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T19:30:29.283664+00:00",
+  "generated_at_utc": "2026-12-13T08:30:58.432879+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -46,7 +46,9 @@
         "reason": "The sky is expected to be too bright for a strong twilight-plume contrast.",
         "model": "solar-geometry-v1"
       },
-      "notified_lead_hours": []
+      "notified_lead_hours": [
+        24
+      ]
     },
     {
       "uid": "05ffd064-8ad7-417e-a36c-905f046c602f",
