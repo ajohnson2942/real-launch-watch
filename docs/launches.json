@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T15:32:08.132476+00:00",
+  "generated_at_utc": "2026-12-15T12:36:20.326877+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -111,6 +111,37 @@
       "notified_lead_hours": []
     },
     {
+      "uid": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "rocket": "Starship",
+      "mission": "Starlink Group 31-3 (Starship Flight 16)",
+      "is_net": true,
+      "date_text": "December 20",
+      "scheduled_date": "2026-12-20",
+      "site": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA",
+      "location_code": null,
+      "time_description": "Sunday, December 20 at 3:00 PM CST",
+      "launch_time_utc": "2026-12-20T21:00:00+00:00",
+      "updated_text": "2026-12-14T19:23:08Z",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
+      "jellyfish": {
+        "likely": false,
+        "confidence": "unavailable",
+        "phase": null,
+        "reference_location": null,
+        "solar_elevation_deg": null,
+        "required_sunlit_altitude_km": null,
+        "sunset_utc": null,
+        "sunrise_utc": null,
+        "minutes_after_sunset": null,
+        "minutes_before_sunrise": null,
+        "window_start_utc": null,
+        "window_end_utc": null,
+        "reason": "Jellyfish prediction is currently limited to California and Florida launch sites.",
+        "model": "solar-geometry-v1"
+      },
+      "notified_lead_hours": []
+    },
+    {
       "uid": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "rocket": "Falcon 9",
       "mission": "Starlink Group 15-19",
@@ -137,37 +168,6 @@
         "window_start_utc": null,
         "window_end_utc": null,
         "reason": "The sky is expected to be too bright for a strong twilight-plume contrast.",
-        "model": "solar-geometry-v1"
-      },
-      "notified_lead_hours": []
-    },
-    {
-      "uid": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "rocket": "Starship",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "is_net": true,
-      "date_text": "December 30",
-      "scheduled_date": "2026-12-30",
-      "site": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA",
-      "location_code": null,
-      "time_description": "Currently scheduled for December 30; exact launch time TBD (month-level estimate)",
-      "launch_time_utc": null,
-      "updated_text": "2026-12-03T20:17:55Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
-      "jellyfish": {
-        "likely": false,
-        "confidence": "unavailable",
-        "phase": null,
-        "reference_location": null,
-        "solar_elevation_deg": null,
-        "required_sunlit_altitude_km": null,
-        "sunset_utc": null,
-        "sunrise_utc": null,
-        "minutes_after_sunset": null,
-        "minutes_before_sunrise": null,
-        "window_start_utc": null,
-        "window_end_utc": null,
-        "reason": "Jellyfish prediction is currently limited to California and Florida launch sites.",
         "model": "solar-geometry-v1"
       },
       "notified_lead_hours": []
