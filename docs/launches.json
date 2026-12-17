@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T23:57:55.894454+00:00",
+  "generated_at_utc": "2026-12-17T05:41:10.847773+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -26,20 +26,20 @@
       "scheduled_date": "2026-12-16",
       "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
       "location_code": "CA",
-      "time_description": "Wednesday, December 16 at 8:16 PM PST",
-      "launch_time_utc": "2026-12-17T04:16:56+00:00",
-      "updated_text": "2026-12-16T22:22:23Z",
+      "time_description": "Wednesday, December 16 at 10:19 PM PST",
+      "launch_time_utc": "2026-12-17T06:19:16+00:00",
+      "updated_text": "2026-12-17T03:50:21Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
         "confidence": "unavailable",
         "phase": null,
         "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": -40.93,
-        "required_sunlit_altitude_km": 2061.5,
+        "solar_elevation_deg": -65.65,
+        "required_sunlit_altitude_km": 9078.8,
         "sunset_utc": "2026-12-17T00:53:06.032669+00:00",
         "sunrise_utc": "2026-12-16T15:02:56.576935+00:00",
-        "minutes_after_sunset": 203.8,
+        "minutes_after_sunset": 326.2,
         "minutes_before_sunrise": null,
         "window_start_utc": null,
         "window_end_utc": null,
@@ -47,6 +47,7 @@
         "model": "solar-geometry-v1"
       },
       "notified_lead_hours": [
+        3,
         24
       ]
     },
@@ -61,7 +62,7 @@
       "location_code": "FL",
       "time_description": "Saturday, December 19 at 3:53 AM EST",
       "launch_time_utc": "2026-12-19T08:53:00+00:00",
-      "updated_text": "2026-12-13T22:29:04Z",
+      "updated_text": "2026-12-17T00:15:16Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -123,7 +124,7 @@
       "location_code": null,
       "time_description": "Sunday, December 20 at 3:00 PM CST",
       "launch_time_utc": "2026-12-20T21:00:00+00:00",
-      "updated_text": "2026-12-15T18:57:17Z",
+      "updated_text": "2026-12-17T00:17:08Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
