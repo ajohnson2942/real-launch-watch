@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T21:05:19.534222+00:00",
+  "generated_at_utc": "2026-12-19T00:25:31.450848+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -28,7 +28,7 @@
       "location_code": "FL",
       "time_description": "Saturday, December 19 at 3:53 AM EST",
       "launch_time_utc": "2026-12-19T08:53:00+00:00",
-      "updated_text": "2026-12-18T19:44:03Z",
+      "updated_text": "2026-12-18T22:55:09Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -61,7 +61,7 @@
       "location_code": "CA",
       "time_description": "Sunday, December 20 at 12:45 PM PST",
       "launch_time_utc": "2026-12-20T20:45:00+00:00",
-      "updated_text": "2026-12-18T16:54:42Z",
+      "updated_text": "2026-12-18T21:47:31Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -123,7 +123,7 @@
       "location_code": "CA",
       "time_description": "Wednesday, December 23 at 12:02 PM PST",
       "launch_time_utc": "2026-12-23T20:02:00+00:00",
-      "updated_text": "2026-12-18T18:27:28Z",
+      "updated_text": "2026-12-18T21:47:31Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -146,15 +146,15 @@
     {
       "uid": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "rocket": "Falcon 9",
-      "mission": "USSF-xxx (\"R-9\")",
-      "is_net": true,
+      "mission": "USSF-494",
+      "is_net": false,
       "date_text": "December 27",
       "scheduled_date": "2026-12-27",
       "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
       "location_code": "CA",
       "time_description": "Sunday, December 27 at 5:48 PM PST",
       "launch_time_utc": "2026-12-28T01:48:00+00:00",
-      "updated_text": "2026-12-18T14:13:00Z",
+      "updated_text": "2026-12-18T21:53:32Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": true,
