@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T23:50:20.437566+00:00",
+  "generated_at_utc": "2026-12-20T04:48:56.721567+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -26,16 +26,16 @@
       "scheduled_date": "2026-12-20",
       "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
       "location_code": "CA",
-      "time_description": "Sunday, December 20 at 12:45 PM PST",
-      "launch_time_utc": "2026-12-20T20:45:00+00:00",
-      "updated_text": "2026-12-19T23:18:32Z",
+      "time_description": "Sunday, December 20 at 12:59 PM PST",
+      "launch_time_utc": "2026-12-20T20:59:29+00:00",
+      "updated_text": "2026-12-20T02:21:35Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
         "confidence": "unavailable",
         "phase": null,
         "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": 30.86,
+        "solar_elevation_deg": 30.14,
         "required_sunlit_altitude_km": 0.0,
         "sunset_utc": "2026-12-21T00:54:46.233212+00:00",
         "sunrise_utc": "2026-12-20T15:05:15.356709+00:00",
@@ -61,7 +61,7 @@
       "location_code": null,
       "time_description": "Sunday, December 20 at 3:00 PM CST",
       "launch_time_utc": "2026-12-20T21:00:00+00:00",
-      "updated_text": "2026-12-19T23:47:21Z",
+      "updated_text": "2026-12-20T01:02:13Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
