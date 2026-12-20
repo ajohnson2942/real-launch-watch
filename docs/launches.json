@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T19:59:05.516772+00:00",
+  "generated_at_utc": "2026-12-20T23:26:15.973854+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -22,13 +22,13 @@
       "rocket": "Starship",
       "mission": "Starlink Group 31-3 (Starship Flight 16)",
       "is_net": false,
-      "date_text": "December 20",
-      "scheduled_date": "2026-12-20",
+      "date_text": "December 21",
+      "scheduled_date": "2026-12-21",
       "site": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA",
       "location_code": null,
-      "time_description": "Sunday, December 20 at 3:10 PM CST",
-      "launch_time_utc": "2026-12-20T21:10:45+00:00",
-      "updated_text": "2026-12-20T19:58:07Z",
+      "time_description": "Monday, December 21 at 3:00 PM CST",
+      "launch_time_utc": "2026-12-21T21:00:00+00:00",
+      "updated_text": "2026-12-20T22:10:21Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -47,7 +47,6 @@
         "model": "solar-geometry-v1"
       },
       "notified_lead_hours": [
-        3,
         24
       ]
     },
@@ -62,7 +61,7 @@
       "location_code": "CA",
       "time_description": "Wednesday, December 23 at 12:02 PM PST",
       "launch_time_utc": "2026-12-23T20:02:00+00:00",
-      "updated_text": "2026-12-20T16:57:20Z",
+      "updated_text": "2026-12-20T20:02:13Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
