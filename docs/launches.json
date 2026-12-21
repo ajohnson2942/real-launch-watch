@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T14:57:53.172385+00:00",
+  "generated_at_utc": "2026-12-21T22:32:34.420953+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -17,39 +17,6 @@
   "launching_now_notifications": true,
   "time_change_notification_window": "one_calendar_month",
   "launches": [
-    {
-      "uid": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "rocket": "Starship",
-      "mission": "Starlink Group 31-3 (Starship Flight 16)",
-      "is_net": false,
-      "date_text": "December 21",
-      "scheduled_date": "2026-12-21",
-      "site": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA",
-      "location_code": null,
-      "time_description": "Monday, December 21 at 3:01 PM CST",
-      "launch_time_utc": "2026-12-21T21:01:35+00:00",
-      "updated_text": "2026-12-21T14:57:19Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
-      "jellyfish": {
-        "likely": false,
-        "confidence": "unavailable",
-        "phase": null,
-        "reference_location": null,
-        "solar_elevation_deg": null,
-        "required_sunlit_altitude_km": null,
-        "sunset_utc": null,
-        "sunrise_utc": null,
-        "minutes_after_sunset": null,
-        "minutes_before_sunrise": null,
-        "window_start_utc": null,
-        "window_end_utc": null,
-        "reason": "Jellyfish prediction is currently limited to California and Florida launch sites.",
-        "model": "solar-geometry-v1"
-      },
-      "notified_lead_hours": [
-        24
-      ]
-    },
     {
       "uid": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "rocket": "Falcon 9",
@@ -3100,6 +3067,37 @@
       "time_description": "Currently scheduled for December 30, 2027; exact launch time TBD (year-level estimate)",
       "launch_time_utc": null,
       "updated_text": "2026-11-30T18:32:37Z",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
+      "jellyfish": {
+        "likely": false,
+        "confidence": "unavailable",
+        "phase": null,
+        "reference_location": "Cape Canaveral / Kennedy Space Center",
+        "solar_elevation_deg": null,
+        "required_sunlit_altitude_km": null,
+        "sunset_utc": null,
+        "sunrise_utc": null,
+        "minutes_after_sunset": null,
+        "minutes_before_sunrise": null,
+        "window_start_utc": null,
+        "window_end_utc": null,
+        "reason": "Exact liftoff time is required before twilight lighting can be predicted.",
+        "model": "solar-geometry-v1"
+      },
+      "notified_lead_hours": []
+    },
+    {
+      "uid": "01642f58-d8a9-4322-87b9-f051591ee165",
+      "rocket": "Falcon 9",
+      "mission": "Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+      "is_net": true,
+      "date_text": "December 30, 2027",
+      "scheduled_date": "2027-12-30",
+      "site": "Unknown Pad, Cape Canaveral SFS, FL, USA",
+      "location_code": "FL",
+      "time_description": "Currently scheduled for December 30, 2027; exact launch time TBD (year half 2-level estimate)",
+      "launch_time_utc": null,
+      "updated_text": "2025-08-07T12:00:33Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
