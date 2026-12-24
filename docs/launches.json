@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T21:16:07.722986+00:00",
+  "generated_at_utc": "2026-12-24T02:29:15.139206+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -22,23 +22,23 @@
       "rocket": "Falcon 9",
       "mission": "Starlink Group 15-21",
       "is_net": false,
-      "date_text": "December 23",
-      "scheduled_date": "2026-12-23",
+      "date_text": "December 24",
+      "scheduled_date": "2026-12-24",
       "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
       "location_code": "CA",
-      "time_description": "Wednesday, December 23 at 2:49 PM PST",
-      "launch_time_utc": "2026-12-23T22:49:25+00:00",
-      "updated_text": "2026-12-23T21:08:21Z",
+      "time_description": "Thursday, December 24 at 11:47 AM PST",
+      "launch_time_utc": "2026-12-24T19:47:00+00:00",
+      "updated_text": "2026-12-24T00:17:43Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
         "confidence": "unavailable",
         "phase": null,
         "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": 19.52,
+        "solar_elevation_deg": 31.75,
         "required_sunlit_altitude_km": 0.0,
-        "sunset_utc": "2026-12-24T00:56:18.961898+00:00",
-        "sunrise_utc": "2026-12-23T15:06:43.612517+00:00",
+        "sunset_utc": "2026-12-25T00:56:53.041536+00:00",
+        "sunrise_utc": "2026-12-24T15:07:09.826255+00:00",
         "minutes_after_sunset": null,
         "minutes_before_sunrise": null,
         "window_start_utc": null,
@@ -47,7 +47,6 @@
         "model": "solar-geometry-v1"
       },
       "notified_lead_hours": [
-        3,
         24
       ]
     },
