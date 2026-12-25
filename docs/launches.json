@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T17:40:21.789287+00:00",
+  "generated_at_utc": "2026-12-25T22:46:28.706432+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -26,16 +26,16 @@
       "scheduled_date": "2026-12-26",
       "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
       "location_code": "CA",
-      "time_description": "Saturday, December 26 at 11:18 AM PST",
-      "launch_time_utc": "2026-12-26T19:18:00+00:00",
-      "updated_text": "2026-12-25T06:50:18Z",
+      "time_description": "Saturday, December 26 at 12:00 PM PST",
+      "launch_time_utc": "2026-12-26T20:00:00+00:00",
+      "updated_text": "2026-12-25T20:56:31Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
         "confidence": "unavailable",
         "phase": null,
         "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": 30.95,
+        "solar_elevation_deg": 31.92,
         "required_sunlit_altitude_km": 0.0,
         "sunset_utc": "2026-12-27T00:58:05.732190+00:00",
         "sunrise_utc": "2026-12-26T15:07:57.256495+00:00",
@@ -46,7 +46,9 @@
         "reason": "The sky is expected to be too bright for a strong twilight-plume contrast.",
         "model": "solar-geometry-v1"
       },
-      "notified_lead_hours": []
+      "notified_lead_hours": [
+        24
+      ]
     },
     {
       "uid": "0825dab9-0f0f-4855-818e-3e88038d5799",
