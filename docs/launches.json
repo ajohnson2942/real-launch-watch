@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T20:48:24.830321+00:00",
+  "generated_at_utc": "2026-12-27T00:38:01.482036+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -18,40 +18,6 @@
   "time_change_notification_window": "one_calendar_month",
   "launches": [
     {
-      "uid": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "rocket": "Falcon 9",
-      "mission": "Starlink Group 15-21",
-      "is_net": false,
-      "date_text": "December 26",
-      "scheduled_date": "2026-12-26",
-      "site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-      "location_code": "CA",
-      "time_description": "Saturday, December 26 at 2:13 PM PST",
-      "launch_time_utc": "2026-12-26T22:13:09+00:00",
-      "updated_text": "2026-12-26T20:24:33Z",
-      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
-      "jellyfish": {
-        "likely": false,
-        "confidence": "unavailable",
-        "phase": null,
-        "reference_location": "Vandenberg Space Force Base",
-        "solar_elevation_deg": 24.23,
-        "required_sunlit_altitude_km": 0.0,
-        "sunset_utc": "2026-12-27T00:58:05.732190+00:00",
-        "sunrise_utc": "2026-12-26T15:07:57.256495+00:00",
-        "minutes_after_sunset": null,
-        "minutes_before_sunrise": null,
-        "window_start_utc": null,
-        "window_end_utc": null,
-        "reason": "The sky is expected to be too bright for a strong twilight-plume contrast.",
-        "model": "solar-geometry-v1"
-      },
-      "notified_lead_hours": [
-        3,
-        24
-      ]
-    },
-    {
       "uid": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "rocket": "Falcon 9",
       "mission": "USSF-494",
@@ -62,7 +28,7 @@
       "location_code": "CA",
       "time_description": "Tuesday, December 29 at 5:20 PM PST",
       "launch_time_utc": "2026-12-30T01:20:00+00:00",
-      "updated_text": "2026-12-26T19:46:15Z",
+      "updated_text": "2026-12-26T22:23:57Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -93,7 +59,7 @@
       "location_code": "CA",
       "time_description": "Saturday, January 2 at 9:38 AM PST",
       "launch_time_utc": "2027-01-02T17:38:00+00:00",
-      "updated_text": "2026-12-26T19:46:00Z",
+      "updated_text": "2026-12-26T22:24:12Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
@@ -3107,6 +3073,37 @@
         "confidence": "unavailable",
         "phase": null,
         "reference_location": "Vandenberg Space Force Base",
+        "solar_elevation_deg": null,
+        "required_sunlit_altitude_km": null,
+        "sunset_utc": null,
+        "sunrise_utc": null,
+        "minutes_after_sunset": null,
+        "minutes_before_sunrise": null,
+        "window_start_utc": null,
+        "window_end_utc": null,
+        "reason": "Exact liftoff time is required before twilight lighting can be predicted.",
+        "model": "solar-geometry-v1"
+      },
+      "notified_lead_hours": []
+    },
+    {
+      "uid": "fd7610d8-d883-4da0-bac2-cbbbbe34a33e",
+      "rocket": "Falcon 9",
+      "mission": "Telesat Lightspeed 10",
+      "is_net": true,
+      "date_text": "December 30, 2027",
+      "scheduled_date": "2027-12-30",
+      "site": "Unknown Pad, Cape Canaveral SFS, FL, USA",
+      "location_code": "FL",
+      "time_description": "Currently scheduled for December 30, 2027; exact launch time TBD (year-level estimate)",
+      "launch_time_utc": null,
+      "updated_text": "2023-09-11T12:45:26Z",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
+      "jellyfish": {
+        "likely": false,
+        "confidence": "unavailable",
+        "phase": null,
+        "reference_location": "Cape Canaveral / Kennedy Space Center",
         "solar_elevation_deg": null,
         "required_sunlit_altitude_km": null,
         "sunset_utc": null,
