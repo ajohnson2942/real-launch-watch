@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T23:44:31.022458+00:00",
+  "generated_at_utc": "2026-12-28T06:06:42.831033+00:00",
   "source": "Launch Library 2",
   "rocket_keywords_filter": [
     "Falcon 9",
@@ -28,7 +28,7 @@
       "location_code": "CA",
       "time_description": "Tuesday, December 29 at 5:20 PM PST",
       "launch_time_utc": "2026-12-30T01:20:00+00:00",
-      "updated_text": "2026-12-26T22:23:57Z",
+      "updated_text": "2026-12-28T01:20:16Z",
       "source_url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/",
       "jellyfish": {
         "likely": false,
